@@ -28,7 +28,7 @@ Version 3.8.0 and earlier were published to
 ## Installation
 
 ```bash
-$OPENSEARCH_HOME/bin/opensearch-plugin install https://maven.codelibs.org/release/org/codelibs/opensearch/opensearch-configsync/3.10.0/opensearch-configsync-3.10.0.zip
+$OPENSEARCH_HOME/bin/opensearch-plugin install https://maven.codelibs.org/release/org/codelibs/opensearch/opensearch-configsync/3.10.1/opensearch-configsync-3.10.1.zip
 ```
 
 Restart the node, then confirm that the plugin is loaded:
@@ -42,7 +42,7 @@ To install a locally built package instead:
 
 ```bash
 mvn clean package
-$OPENSEARCH_HOME/bin/opensearch-plugin install file:target/releases/opensearch-configsync-3.10.0-SNAPSHOT.zip
+$OPENSEARCH_HOME/bin/opensearch-plugin install file:target/releases/opensearch-configsync-3.10.1-SNAPSHOT.zip
 ```
 
 Use `opensearch-plugin remove configsync` to uninstall.
